@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "VendingAutomat/1.0.0": {
+        "runtime": {
+          "VendingAutomat.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "VendingAutomat/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

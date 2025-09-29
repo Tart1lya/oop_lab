@@ -1,0 +1,14 @@
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/bin/Debug/net9.0/VendingAutomat
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/bin/Debug/net9.0/VendingAutomat.deps.json
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/bin/Debug/net9.0/VendingAutomat.runtimeconfig.json
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/bin/Debug/net9.0/VendingAutomat.dll
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/bin/Debug/net9.0/VendingAutomat.pdb
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/obj/Debug/net9.0/VendingAutomat.GeneratedMSBuildEditorConfig.editorconfig
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/obj/Debug/net9.0/VendingAutomat.AssemblyInfoInputs.cache
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/obj/Debug/net9.0/VendingAutomat.AssemblyInfo.cs
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/obj/Debug/net9.0/VendingAutomat.csproj.CoreCompileInputs.cache
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/obj/Debug/net9.0/VendingAutomat.dll
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/obj/Debug/net9.0/refint/VendingAutomat.dll
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/obj/Debug/net9.0/VendingAutomat.pdb
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/obj/Debug/net9.0/VendingAutomat.genruntimeconfig.cache
+/Users/goodkid/cssharp/oop_lab/VendingAutomat/obj/Debug/net9.0/ref/VendingAutomat.dll
